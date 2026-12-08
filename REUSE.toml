@@ -1,0 +1,17 @@
+# Licensing of the files that carry no header of their own (REUSE 3.2,
+# https://reuse.software). A Koloq source states its license in its first lines
+# (SPDX-License-Identifier); the files below cannot or need not.
+version = 1
+
+[[annotations]]
+path = [
+    "*.md",
+    "*.toml",
+    "koloq.lock",
+    "LICENSE-MIT",
+    "LICENSE-APACHE",
+    ".gitignore",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Koloq contributors"
+SPDX-License-Identifier = "MIT OR Apache-2.0"
