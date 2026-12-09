@@ -1,12 +1,11 @@
 # hello
 
-The example application of the Koloq **staging** index
-(<https://index-staging.koloq.org/>): a greeting, published by pull request,
-signed, and installed with `kqapp`.
+The example application of the Koloq package index (<https://index.koloq.org/>):
+a greeting, published by pull request, signed, and installed with `kqapp`.
 
 ```sh
-kqapp run hello --index https://index-staging.koloq.org/ -- Ada     # Hello, Ada!
-kqapp install hello --index https://index-staging.koloq.org/
+kqapp run hello --index https://index.koloq.org/ -- Ada     # Hello, Ada!
+kqapp install hello --index https://index.koloq.org/
 HELLO_NAME=Ada hello
 ```
 
